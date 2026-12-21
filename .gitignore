@@ -1,2 +1,7 @@
 ﻿*.class
 .vscode/
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+out/
